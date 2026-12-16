@@ -1,0 +1,1 @@
+auto_safari_drag: frames=1346 drag_ok=1348 drag_fail=0 init_xy=(0,53,1304x777) mid_xy=(0,53) end_xy=(0,53) out=safari-drag.json

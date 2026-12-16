@@ -1,0 +1,99 @@
+=== Kernel and Boot Args ===
+Darwin 27.3.0 arm64
+-v vc-text=1 cpus=12 sheng-smp=1 rootauth=0 amfi_get_out_of_my_way=1 lp-sip0=2050 droidvm-display-hz=90 droidvm-timebase-hz=24000000 x1e-panic-wait=25 x1e-hid-irq=2 x1e-touch-native=2 x1e-batt=1 x1e-backlight=1 x1e-cpufreq=3 ca-free-wakeup=1 ca-triple-buffer=1 x1e-native-metal=1 x1e-fb-bgra=1 x1e-gpu-irq=1 x1e-gpu-dcvs=1 x1e-dpu-flip=2 x1e-scale=1 x1e-gpu-va-gib=7 x1e-dpu-90hz=2 x1e-gpu-preempt=3 x1e-memlat=1 x1e-dpu-pcc=1 x1e-dpu-10bit=1 x1e-gpu-cboost=11 x1e-ddr-bw-floor=1 x1e-gpu-dcvs-min=2 x1e-gpu-actlr=0x303 x1e-gpu-anim-opp=10 x1e-dpu-90hz-min-mhz=89500 x1e-wifi-aj=0 x1e-bt=4 x1e-qrtr-probe=1 x1e-ssbs=1 x1e-awdl=1 x1e-awdl-dp=4 x1e-vm29=1 x1e-vm30=1 x1e-sdr=1 x1e-vm31=1 x1e-boot-wdog=300 x1e-dpu-irq=2 x1e-ets=1 x1e-ext=2 x1e-dp-auto=3 x1e-typec-pan=3 x1e-wifi-drain=1 x1e-dpr=1 x1e-vm32=1 x1e-vm34=1 x1e-camera=3
+=== Sysctl Knobs ===
+debug.x1e_boot_wdog = 0
+debug.x1e_gpu_opp_lock = 0
+debug.x1e_gpu_dcvs_swap_opp = 6
+debug.x1e_gpu_2m_pages = 1
+debug.x1e_gpu_llcc = 1
+debug.x1e_ddr_bw_floor = 1
+debug.x1e_gpu_slumber = 0
+=== NativeAdrenoGpuPublished ===
+"X1EGpuIrqFence" = 42314
+"X1EGpuDcvsChanges" = 2400
+"X1EGpuDcvsBusyPct" = 10
+"X1EGpuIrqEnabled" = Yes
+"X1EGpuDcvsWakeBoosts" = 135
+"X1EGpuSlumberWakes" = 0
+"X1EGpuGxPowered" = Yes
+"X1EGpuContig2mMiB" = 0
+"X1EGpuDcvsFailedVotes" = 0
+"X1EGpuFreqMHz" = 1250
+"X1EGpuPoisoned" = No
+"X1EGpuStatusPageReady" = Yes
+"X1EGpuResets" = 0
+"X1EGpuManifestSubmits" = 42316
+"X1EGpuIrqWakes" = 59753
+"X1EGpuPtPagesUsed" = 1363
+"X1EGpuDcvsEnabled" = Yes
+"X1EGpuStatusPageMaps" = 47
+"X1EGpuSlumberEntries" = 0
+"X1EGpuIrqTotal" = 51914
+"X1EGpuManifestFlexSubmits" = 42316
+"X1EGpuPtL2Blocks" = 0
+"X1EGpuRecoveryFailures" = 0
+"X1EGpuRecoveryEpoch" = 0
+"X1EGpuRecoverEnabled" = Yes
+"X1EGpuOppIdx" = 11
+"X1EGpuIrqTimeouts" = 0
+"X1EGpuBwIdx" = 8
+=== HiDPI Modes ===
+main=1 builtin=1
+active logical=1472x920 pixels=2944x1840 refresh=90.000000Hz
+mode logical=979x612 pixels=1958x1224 refresh=90.000000Hz
+mode logical=979x612 pixels=1958x1224 refresh=60.000000Hz
+mode logical=1024x640 pixels=2048x1280 refresh=90.000000Hz
+mode logical=1024x640 pixels=2048x1280 refresh=60.000000Hz
+mode logical=1102x688 pixels=2204x1376 refresh=90.000000Hz
+mode logical=1102x688 pixels=2204x1376 refresh=60.000000Hz
+mode logical=1152x720 pixels=2304x1440 refresh=90.000000Hz
+mode logical=1152x720 pixels=2304x1440 refresh=60.000000Hz
+mode logical=1224x765 pixels=2448x1530 refresh=90.000000Hz
+mode logical=1224x765 pixels=2448x1530 refresh=60.000000Hz
+mode logical=1280x800 pixels=2560x1600 refresh=90.000000Hz
+mode logical=1280x800 pixels=2560x1600 refresh=60.000000Hz
+mode logical=1286x803 pixels=2572x1606 refresh=90.000000Hz
+mode logical=1286x803 pixels=2572x1606 refresh=60.000000Hz
+mode logical=1344x840 pixels=2688x1680 refresh=90.000000Hz
+mode logical=1344x840 pixels=2688x1680 refresh=60.000000Hz
+mode logical=1408x880 pixels=2816x1760 refresh=90.000000Hz
+mode logical=1408x880 pixels=2816x1760 refresh=60.000000Hz
+mode logical=1472x920 pixels=2944x1840 refresh=90.000000Hz
+mode logical=1472x920 pixels=2944x1840 refresh=60.000000Hz
+mode logical=1531x956 pixels=3062x1912 refresh=90.000000Hz
+mode logical=1531x956 pixels=3062x1912 refresh=60.000000Hz
+mode logical=1600x1000 pixels=3200x2000 refresh=90.000000Hz
+mode logical=1600x1000 pixels=3200x2000 refresh=60.000000Hz
+mode logical=1607x1004 pixels=3214x2008 refresh=90.000000Hz
+mode logical=1607x1004 pixels=3214x2008 refresh=60.000000Hz
+mode logical=1680x1050 pixels=3360x2100 refresh=90.000000Hz
+mode logical=1680x1050 pixels=3360x2100 refresh=60.000000Hz
+mode logical=1714x1071 pixels=3428x2142 refresh=90.000000Hz
+mode logical=1714x1071 pixels=3428x2142 refresh=60.000000Hz
+mode logical=1792x1120 pixels=3584x2240 refresh=90.000000Hz
+mode logical=1792x1120 pixels=3584x2240 refresh=60.000000Hz
+mode logical=1837x1148 pixels=3674x2296 refresh=90.000000Hz
+mode logical=1837x1148 pixels=3674x2296 refresh=60.000000Hz
+mode logical=1920x1200 pixels=3840x2400 refresh=90.000000Hz
+mode logical=1920x1200 pixels=3840x2400 refresh=60.000000Hz
+mode logical=1958x1224 pixels=1958x1224 refresh=90.000000Hz
+mode logical=1958x1224 pixels=1958x1224 refresh=60.000000Hz
+mode logical=2048x1280 pixels=2048x1280 refresh=90.000000Hz
+mode logical=2048x1280 pixels=2048x1280 refresh=60.000000Hz
+mode logical=2204x1376 pixels=2204x1376 refresh=90.000000Hz
+mode logical=2204x1376 pixels=2204x1376 refresh=60.000000Hz
+mode logical=2304x1440 pixels=2304x1440 refresh=90.000000Hz
+mode logical=2304x1440 pixels=2304x1440 refresh=60.000000Hz
+mode logical=2448x1530 pixels=2448x1530 refresh=90.000000Hz
+mode logical=2448x1530 pixels=2448x1530 refresh=60.000000Hz
+mode logical=2560x1600 pixels=2560x1600 refresh=90.000000Hz
+mode logical=2560x1600 pixels=2560x1600 refresh=60.000000Hz
+mode logical=2572x1606 pixels=2572x1606 refresh=90.000000Hz
+mode logical=2572x1606 pixels=2572x1606 refresh=60.000000Hz
+mode logical=2688x1680 pixels=2688x1680 refresh=90.000000Hz
+mode logical=2688x1680 pixels=2688x1680 refresh=60.000000Hz
+mode logical=2816x1760 pixels=2816x1760 refresh=90.000000Hz
+mode logical=2816x1760 pixels=2816x1760 refresh=60.000000Hz
+mode logical=2944x1840 pixels=2944x1840 refresh=90.000000Hz
+mode logical=2944x1840 pixels=2944x1840 refresh=60.000000Hz

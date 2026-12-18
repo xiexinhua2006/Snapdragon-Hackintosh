@@ -1,0 +1,15 @@
+target=0 bad_voxels=32768/32768 bad_planes=32/32
+target=1 bad_voxels=32768/32768 bad_planes=32/32
+layers-rc=1
+scheduled=90 early=90 completed=90 stale=0 order_errors=0
+order-rc=0
+target=0 bad_voxels=32768/32768 bad_planes=32/32
+target=1 bad_voxels=32768/32768 bad_planes=32/32
+layers-rc=1
+scheduled=90 early=90 completed=90 stale=0 order_errors=0
+order-rc=0
+target=0 bad_voxels=32768/32768 bad_planes=32/32
+target=1 bad_voxels=32768/32768 bad_planes=32/32
+layers-rc=1
+scheduled=90 early=90 completed=90 stale=0 order_errors=0
+order-rc=0

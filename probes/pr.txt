@@ -1,0 +1,21 @@
+target=0 bad_voxels=0/32768 bad_planes=0/32
+target=1 bad_voxels=0/32768 bad_planes=0/32
+layers-rc=0
+scheduled=90 early=0 completed=90 stale=0 order_errors=0
+order-rc=0
+disabled
+scheduled=90 early=90 completed=90 stale=0 order_errors=0
+target=0 bad_voxels=0/32768 bad_planes=0/32
+target=1 bad_voxels=0/32768 bad_planes=0/32
+layers-rc=0
+scheduled=90 early=0 completed=90 stale=0 order_errors=0
+order-rc=0
+disabled
+scheduled=90 early=90 completed=90 stale=0 order_errors=0
+target=0 bad_voxels=0/32768 bad_planes=0/32
+target=1 bad_voxels=0/32768 bad_planes=0/32
+layers-rc=0
+scheduled=90 early=0 completed=90 stale=0 order_errors=0
+order-rc=0
+disabled
+scheduled=90 early=90 completed=90 stale=0 order_errors=0

@@ -1,0 +1,118 @@
+RUN main
+rounds=8 gate_timeouts=8 errors=0 submit_ms=481.308
+scheduled=90 early=90 completed=90 stale=0 order_errors=0
+BENCH_SUBMIT_SYNC_100: 5.64 ms (56.35 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.57 ms (35.67 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.90 ms (29.00 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.56 ms (35.59 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.90 ms (29.05 us/submit)
+RUN previous
+rounds=8 gate_timeouts=8 errors=0 submit_ms=468.780
+scheduled=90 early=0 completed=90 stale=0 order_errors=0
+target=0 bad_voxels=0/32768 bad_planes=0/32
+target=1 bad_voxels=0/32768 bad_planes=0/32
+BENCH_SUBMIT_SYNC_100: 3.55 ms (35.47 us/submit)
+BENCH_SUBMIT_SYNC_100: 6.02 ms (60.16 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.00 ms (29.96 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.51 ms (35.14 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.87 ms (28.70 us/submit)
+RUN candidate
+rounds=8 gate_timeouts=0 errors=0 submit_ms=0.787
+scheduled=90 early=0 completed=90 stale=0 order_errors=0
+target=0 bad_voxels=0/32768 bad_planes=0/32
+target=1 bad_voxels=0/32768 bad_planes=0/32
+BENCH_SUBMIT_SYNC_100: 7.50 ms (75.03 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.89 ms (28.89 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.52 ms (35.21 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.86 ms (28.60 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.50 ms (35.02 us/submit)
+RUN previous
+BENCH_SUBMIT_SYNC_100: 2.97 ms (29.72 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.50 ms (34.95 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.73 ms (37.33 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.51 ms (35.07 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.74 ms (37.41 us/submit)
+RUN candidate
+BENCH_SUBMIT_SYNC_100: 3.52 ms (35.15 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.31 ms (23.13 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.47 ms (34.68 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.80 ms (27.96 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.49 ms (34.88 us/submit)
+RUN main
+BENCH_SUBMIT_SYNC_100: 3.54 ms (35.36 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.88 ms (28.75 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.71 ms (37.07 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.95 ms (29.50 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.92 ms (29.21 us/submit)
+RUN candidate
+BENCH_SUBMIT_SYNC_100: 3.54 ms (35.44 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.51 ms (35.06 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.39 ms (33.92 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.84 ms (28.42 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.50 ms (35.05 us/submit)
+RUN main
+BENCH_SUBMIT_SYNC_100: 2.89 ms (28.94 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.95 ms (29.50 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.41 ms (34.11 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.11 ms (31.07 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.92 ms (29.22 us/submit)
+RUN previous
+BENCH_SUBMIT_SYNC_100: 2.91 ms (29.11 us/submit)
+BENCH_SUBMIT_SYNC_100: 4.05 ms (40.50 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.85 ms (28.47 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.91 ms (29.11 us/submit)
+BENCH_SUBMIT_SYNC_100: 4.42 ms (44.18 us/submit)
+RUN candidate
+BENCH_SUBMIT_SYNC_100: 2.84 ms (28.43 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.50 ms (35.04 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.51 ms (35.12 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.82 ms (28.24 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.49 ms (34.90 us/submit)
+RUN previous
+BENCH_SUBMIT_SYNC_100: 3.56 ms (35.57 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.66 ms (36.57 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.56 ms (25.63 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.43 ms (34.32 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.95 ms (29.47 us/submit)
+RUN main
+BENCH_SUBMIT_SYNC_100: 3.54 ms (35.42 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.51 ms (25.09 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.32 ms (33.20 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.54 ms (35.38 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.60 ms (35.99 us/submit)
+RUN previous
+BENCH_SUBMIT_SYNC_100: 2.95 ms (29.50 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.49 ms (24.87 us/submit)
+BENCH_SUBMIT_SYNC_100: 4.15 ms (41.55 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.51 ms (35.12 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.14 ms (31.37 us/submit)
+RUN main
+BENCH_SUBMIT_SYNC_100: 2.91 ms (29.06 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.72 ms (37.17 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.63 ms (36.31 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.55 ms (35.46 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.99 ms (29.92 us/submit)
+RUN candidate
+BENCH_SUBMIT_SYNC_100: 3.82 ms (38.17 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.85 ms (28.51 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.81 ms (28.08 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.85 ms (28.52 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.48 ms (34.78 us/submit)
+RUN main
+BENCH_SUBMIT_SYNC_100: 3.54 ms (35.36 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.64 ms (36.41 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.93 ms (29.31 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.65 ms (36.52 us/submit)
+BENCH_SUBMIT_SYNC_100: 6.80 ms (67.97 us/submit)
+RUN candidate
+BENCH_SUBMIT_SYNC_100: 3.51 ms (35.10 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.88 ms (28.78 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.46 ms (34.64 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.78 ms (37.81 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.90 ms (29.01 us/submit)
+RUN previous
+BENCH_SUBMIT_SYNC_100: 3.01 ms (30.05 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.66 ms (36.59 us/submit)
+BENCH_SUBMIT_SYNC_100: 2.99 ms (29.88 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.58 ms (35.79 us/submit)
+BENCH_SUBMIT_SYNC_100: 3.42 ms (34.21 us/submit)

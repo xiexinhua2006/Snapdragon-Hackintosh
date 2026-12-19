@@ -1,0 +1,12 @@
+METAL_DEVICE: maxWS=5.25GiB maxBuf=2048.00MiB tgMem=32KiB unified=1
+OPENCL_GPU: CU=8 freq=1000MHz globalMem=5.25GiB maxAlloc=0.50GiB localMem=32KiB maxWG=256
+PSO_WIDTHS: bw_scalar=(tew=128,max=1024) bw_vec4=(tew=128,max=1024) fp32=(tew=128,max=1024) gemm=(tew=128,max=1024)
+BENCH_BW_SCALAR: 58.74 GB/s (36.56 ms for 16 x 128MB)
+BENCH_BW_VEC4: 61.09 GB/s (35.15 ms for 16 x 128MB)
+BENCH_ALU_FP32: 1.128 TFLOPS (60.93 ms)
+BENCH_ALU_FP16: 1.125 TFLOPS (61.10 ms)
+BENCH_DISPATCH_RAW_500: 5.09 ms (10.18 us/dispatch)
+BENCH_DISPATCH_INDEP_500: 1.14 ms (2.28 us/dispatch)
+BENCH_SUBMIT_SYNC_100: 5.29 ms (52.93 us/submit)
+BENCH_SGEMM_1024: 95.61 GFLOPS (224.61 ms for 10 reps, C[0]=107.52)
+BENCH_BLUR3K_6PASS: avg=1.16 ms p50=1.16 ms p95=1.29 ms max=1.30 ms (eq 860.3 FPS)

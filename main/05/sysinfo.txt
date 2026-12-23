@@ -1,0 +1,10 @@
+Darwin 27.3.0 arm64
+cpus=12 droidvm-display-hz=90 ca-free-wakeup=1 ca-triple-buffer=1 x1e-native-metal=1 x1e-gpu-dcvs=1 x1e-dpu-flip=2 x1e-dpu-90hz=2 x1e-gpu-preempt=3 x1e-ddr-bw-floor=1 x1e-gpu-anim-opp=10 x1e-nvram-ro=1
+debug.x1e_boot_wdog = 0
+debug.x1e_gpu_opp_lock = 0
+debug.x1e_gpu_dcvs_swap_opp = 6
+debug.x1e_gpu_2m_pages = 1
+debug.x1e_gpu_llcc = 1
+debug.x1e_ddr_bw_floor = 1
+debug.x1e_gpu_slumber = 0
+active logical=1472x920 pixels=2944x1840 refresh=90.000000Hz
